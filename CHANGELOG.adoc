@@ -2,6 +2,10 @@
 
 == v2.5.6
 
+=== New features and improvements
+
+- https://github.com/eclipse-sirius/sirius-emf-json/issues/70[#70] Improve custom data types support
+
 === Bug fixes
 
 - https://github.com/eclipse-sirius/sirius-emf-json/issues/90[#90] Report JSON load failures as `IOException` and allow callers to raise Gson's nesting limit with `JsonResource.OPTION_JSON_NESTING_LIMIT`.
