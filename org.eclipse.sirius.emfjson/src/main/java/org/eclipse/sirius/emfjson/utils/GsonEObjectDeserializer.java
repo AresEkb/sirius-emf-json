@@ -362,7 +362,7 @@ public class GsonEObjectDeserializer implements JsonDeserializer<List<EObject>> 
                 if (eGet instanceof InternalEList<?>) {
                     @SuppressWarnings("unchecked")
                     InternalEList<Object> list = (InternalEList<Object>) eGet;
-                    if (!list.contains(value)) {
+                    if (!JsonHelper.isSetByInverse(object, feature, value)) {
                         list.addUnique(position, value);
                     }
                 }
