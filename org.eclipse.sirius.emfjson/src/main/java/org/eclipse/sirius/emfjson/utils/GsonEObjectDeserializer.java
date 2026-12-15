@@ -245,7 +245,8 @@ public class GsonEObjectDeserializer implements JsonDeserializer<List<EObject>> 
             for (Entry<String, JsonElement> entry : schemaLocationSet) {
                 String schemaLocation = entry.getValue().getAsString();
 
-                if (this.resourceSet != null && schemaLocation != null && schemaLocation.length() > 0) {
+                if (this.resourceSet != null && schemaLocation != null && schemaLocation.length() > 0
+                        && this.resourceSet.getPackageRegistry().getEPackage(entry.getKey()) == null) {
                     URI uri = URI.createURI(schemaLocation);
                     if (this.uriHandler != null) {
                         uri = this.uriHandler.resolve(uri);

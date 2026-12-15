@@ -43,6 +43,7 @@ import org.eclipse.sirius.emfjson.tests.internal.unit.save.OperationsSaveTests;
 import org.eclipse.sirius.emfjson.tests.internal.unit.save.SerializeOptionsTests;
 import org.eclipse.sirius.emfjson.tests.internal.unit.save.SubPackageSaveTests;
 import org.eclipse.sirius.emfjson.tests.internal.unit.save.TypeParametersSaveTests;
+import org.eclipse.sirius.emfjson.tests.internal.options.SchemaLocationRegistryTests;
 import org.junit.runner.RunWith;
 import org.junit.runners.Suite;
 import org.junit.runners.Suite.SuiteClasses;
@@ -57,7 +58,7 @@ import junit.textui.TestRunner;
  * @author <a href="mailto:guillaume.coutable@obeo.fr">Guillaume Coutable</a>
  */
 @RunWith(Suite.class)
-@SuiteClasses({ AnnotationSaveTests.class, AttributesSaveTests.class, ClassSaveTests.class, DataTypeSaveTests.class, EnumerationsSaveTests.class, ExtendedMetaDataTests.class,
+@SuiteClasses({ SchemaLocationRegistryTests.class, AnnotationSaveTests.class, AttributesSaveTests.class, ClassSaveTests.class, DataTypeSaveTests.class, EnumerationsSaveTests.class, ExtendedMetaDataTests.class,
         JsonHelperDataLoadTests.class, OperationsSaveTests.class, ContainmentReferencesSaveTests.class, NonContainmentReferencesSaveTests.class, SerializeOptionsTests.class, SubPackageSaveTests.class,
         TypeParametersSaveTests.class, StandaloneIntegrationTests.class, AnnotationLoadTests.class, AttributesLoadTests.class, ClassLoadTests.class, DataTypeLoadTests.class,
         EnumerationsLoadTests.class, OperationLoadTests.class, ContainmentReferencesLoadTests.class, NonContainmentReferencesLoadTests.class, DeserializeOptionsTests.class, SubPackageLoadTests.class,
